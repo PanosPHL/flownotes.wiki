@@ -7,6 +7,7 @@
 * A user can sign up for a flowNotes account if they do not already have one
 * Both forms are accessible via a styled modal
 * Validation errors will be pushed back to the user if the forms do not contain the proper content
+* Users cannot update or delete resources that do not belong to them
 
 ### Flows
 * Users can create based on any Youtube video
@@ -17,3 +18,11 @@
 ## Bonuses:
 
 ### Notes
+* A user can add a timestamped note to their flow
+* Notes will automatically pause the video and become active on playback when the video hits the note's associated timestamp
+* A user can edit their notes in a flow
+* A user can delete a note from a flow
+
+### Categories
+* A user can classify their flow into a category
+* A user can browse flows by category
