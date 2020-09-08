@@ -22,4 +22,5 @@
   `duration: 807,`
   `thumbnail: 'http://thumbnail.png'`
 `}`
+
 }
