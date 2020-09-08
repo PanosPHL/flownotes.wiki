@@ -15,10 +15,11 @@
 * `notes: [`
 `{ id: 4, content: 'This is a note', timestamp: 4.06789, flowId: 1, updatedAt: ~, createdAt: ~ },`
 `...etc.]`,
-*newNote: {
-  id: 'vdvrfvgdfbvtr',
-  title: 'newTitle',
-  url: 'http://youtube.com/watch?v=dvsvbvfbbt',
-  duration: 807,
-  thumbnail: 'http://thumbnail.png'
+* `newNote: {`
+  `id: 'vdvrfvgdfbvtr',`
+  `title: 'newTitle',`
+  `url: 'http://youtube.com/watch?v=dvsvbvfbbt',`
+  `duration: 807,`
+  `thumbnail: 'http://thumbnail.png'`
+`}`
 }
