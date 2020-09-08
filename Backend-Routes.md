@@ -3,4 +3,4 @@
 ### session
 
 * _GET api/session_
-** florben
+  * Returns the current user if there is one
