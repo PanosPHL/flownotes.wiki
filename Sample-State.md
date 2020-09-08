@@ -5,4 +5,7 @@
   `createdAt: xxxxxxxx,`
   `updatedAt: xxxxxxxx`
 `}`,
-* categories: []
+* `categories: [`
+`{ id: 1, name: 'League of Legends', cover: '/images/lol-cover.jpg' },`
+`{ id: 2, name: 'Super Smash Bros. Melee, cover: '/images/ssbm.png' }`
+`...etc.]`
