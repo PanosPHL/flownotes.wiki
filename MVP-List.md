@@ -3,6 +3,7 @@
 ### Hosting on Heroku (8/31/20)
 
 ### User Authentication (9/1/20, 2 Days)
+* Someone without an account can log in as a demo user
 * A user can log in to flowNotes if they already have an account
 * A user can sign up for a flowNotes account if they do not already have one
 * Both forms are accessible via a styled modal
@@ -10,7 +11,7 @@
 * Users cannot update or delete resources that do not belong to them
 
 ### Flows (9/3/20, 3 Days)
-* Users can create based on any Youtube video
+* Users can create a flow based on any Youtube video
 * A user can edit their flow title
 * A user can delete their flow
 * A user can assign their flow to a category
